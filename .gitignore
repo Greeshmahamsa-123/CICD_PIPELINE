@@ -1,0 +1,5 @@
+# .gitignore
+__pycache__/
+*.pyc
+test_venv/
+.env
